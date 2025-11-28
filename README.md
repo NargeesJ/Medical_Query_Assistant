@@ -303,9 +303,9 @@ Once the server is running, visit:
 5. Open a Pull Request
 
 
-## 👥 Authors
+## 👥 Author
 
-- Your Name - Nargees Jahan
+- Nargees Jahan
 
 ## 🙏 Acknowledgments
 
