@@ -1,0 +1,17 @@
+gradio
+langchain
+langchain_community
+langchain_core
+langchain_openai
+pandas
+pyprojroot
+python-dotenv
+PyYAML
+sqlalchemy
+openai
+openpyxl
+tavily-python
+langgraph
+fastapi
+uvicorn
+pydantic
